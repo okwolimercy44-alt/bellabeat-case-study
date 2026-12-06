@@ -1,0 +1,17 @@
+# Jupyter autosave folder
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+
+# Private settings (never upload)
+.env
+
+# Raw data files (download them from Kaggle instead; see README)
+*.csv
+data/
+
+# Windows and Mac system files
+Thumbs.db
+desktop.ini
+.DS_Store
